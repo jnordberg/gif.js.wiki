@@ -1,6 +1,6 @@
 Yep, this is the gif.js wiki!
 
-## Sites using gif.jss
+## Sites using gif.js
 
 Feel free to add your site to the list (providing that it is open source of course)
 
