@@ -1,4 +1,4 @@
-Yep, this is the gif.js wiki!~
+Yep, this is the gif.js wiki!
 
 ## Sites using gif.js
 
